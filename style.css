@@ -4,7 +4,8 @@ body { max-width: 1160px; margin: auto; padding: 0 20px 50px }
 a { color: inherit; text-decoration: none }
 header, nav, .heading, .actions, .cards, .board, .meta { display: flex; align-items: center }
 header, .heading { justify-content: space-between; gap: 12px }
-header { height: 65px; border-bottom: 1px solid var(--line) }
+header { height: 65px }
+body:has(main .list) nav a[href="#new"] { display: none }
 .brand { font-size: 23px; font-weight: 700 }
 nav, .cards { gap: 6px }
 button, .button { font: 700 14px/1.2 inherit; font-family: inherit; font-size: 14px; font-weight: 700; color: #222; cursor: pointer; background: white; border: 1px solid var(--line); padding: 0 16px; min-height: 44px; display: inline-grid; place-items: center; border-radius: 0 }
