@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fafaf8">
+  <title>Hand Archive</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="hands.js" defer></script>
+  <script src="archive.js" defer></script>
+</head>
+<body>
+  <header><a class="brand" href="#archive">Hand Archive</a>
+    <nav aria-label="Main"><a class="button" href="#archive">Archive</a><a class="button" href="#new">New Hand</a></nav>
+  </header>
+  <main id="view"></main>
+  <p id="notice" role="status"></p>
+  <dialog id="picker" aria-labelledby="picker-title">
+    <div class="heading"><h2 id="picker-title">Choose a card</h2><button id="close" autofocus>Close</button></div>
+    <p>Choose a rank and suit for the active slot.</p>
+    <div id="deck"></div>
+    <button id="clear" hidden>Clear slot</button>
+  </dialog>
+  <dialog id="remove" aria-labelledby="remove-title">
+    <h2 id="remove-title">Delete this hand?</h2><p id="remove-name"></p>
+    <div class="actions"><button id="keep" autofocus>Cancel</button><button id="confirm" class="primary">Delete</button></div>
+  </dialog>
+</body>
+</html>
